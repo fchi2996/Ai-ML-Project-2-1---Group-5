@@ -22,6 +22,7 @@ The project consists of four main stages:
 
 ### Repository structure
 
+```
 Ai-ML-Project-2-1--Group-5/
 │
 ├── README.md
@@ -34,9 +35,17 @@ Ai-ML-Project-2-1--Group-5/
 │   ├── Project/
 │   │   └── Automation/
 │   │       ├── src/
-│   │       │   └── MLAgentLauncher.java
-│   │       ├── randomizer/
-│   │       └── csv_plugin/
+│   │       │   ├── MLAgentLauncher.java
+│   │       │   └── results/
+│   │       │       └── csv_output/
+│   │       │
+│   │       └── randomizer/
+│   │           ├── Hyperparameter.py
+│   │           ├── HyperparameterRandomizer.py
+│   │           ├── HyperparameterWeighted.py
+│   │           └── history.json
+│   │
+│   ├── csv-plugin/
 │   │
 │   └── results/
 │       └── merged/
@@ -44,6 +53,7 @@ Ai-ML-Project-2-1--Group-5/
 └── documentation/
     ├── Automation_Instructions.md
     └── Docker_Instructions.md
+```
 
 ### Running experiments (further documentation)
 Installation, configuration and execution of the Java launcher, hyperparameter randomizer and CSV Writer:
