@@ -74,7 +74,8 @@ public class MLAgentLauncher {
                         "python",
                         randomizerScript.getAbsolutePath(),
                         configPath,
-                        new File(randomizerScript.getParentFile(), outputConfigPath).getAbsolutePath()
+                        new File(randomizerScript.getParentFile(), outputConfigPath).getAbsolutePath(),
+                        new File(randomizerScript.getParentFile(), "history.json").getAbsolutePath()
                     );
 
                 randomizer.inheritIO();
