@@ -8,14 +8,38 @@ import sys
 import yaml
 
 CSV_COLUMNS = [
-    "Step", "Policy/Entropy", "Environment/Episode Length", "Trainer Step",
-    "Policy/Extrinsic Value Estimate", "Environment/Cumulative Reward", "Policy/Extrinsic Reward",
-    "Losses/Policy Loss", "Losses/Value Loss", "Policy/Learning Rate", "Policy/Epsilon",
-    "Policy/Beta", "Is Training",
+    "Step",
+    "Policy/Entropy",
+    "Environment/Episode Length",
+    "Trainer Step",
+    "Policy/Extrinsic Value Estimate",
+    "Environment/Cumulative Reward",
+    "Policy/Extrinsic Reward",
+    "Losses/Policy Loss",
+    "Losses/Value Loss",
+    "Policy/Learning Rate",
+    "Policy/Epsilon",
+    "Policy/Beta",
+    "Is Training",
 ]
 
-DEFAULT_PARAMS = ["learning_rate", "batch_size", "buffer_size", "hidden_units", "num_layers",
-                  "gamma", "beta"]
+DEFAULT_PARAMS = [
+    "learning_rate",
+    "batch_size",
+    "buffer_size",
+    "hidden_units",
+    "num_layers",
+    "gamma",
+    "beta",
+]
+
+COMPLEXITY = {
+    "3DBall": 14,
+    "PushBlock": 19,
+    "Sorter": 24,
+    "Crawler": 28,
+    "GridFoodCollector": 33,
+}
 
 
 def fail(msg):
@@ -28,15 +52,17 @@ def realign(vals):
     pair = next((i for i in range(2, len(mid) - 1) if mid[i] == mid[i + 1]), None)
     if pair is None:
         raise ValueError("cannot find the Cumulative/Extrinsic Reward pair")
-    trainer_step, value_est, cum, ext = mid[pair - 2:pair + 2]
-    rest = mid[:pair - 2] + mid[pair + 2:]
+    trainer_step, value_est, cum, ext = mid[pair - 2 : pair + 2]
+    rest = mid[: pair - 2] + mid[pair + 2 :]
 
     group_b = None
     if len(rest) == 2:
         group_a = rest
     elif len(rest) == 7:
+
         def looks_like_b(w):  # learning rate, epsilon, beta
             return w[2] < 0.01 and 0 < w[3] < 0.5 and 0 < w[4] < 0.1
+
         first, last = looks_like_b(rest[0:5]), looks_like_b(rest[2:7])
         if first == last:
             raise ValueError("ambiguous column order")
@@ -44,16 +70,32 @@ def realign(vals):
     else:
         raise ValueError(f"unexpected number of values ({len(vals)})")
 
-    entropy, ep_len = sorted(group_a)  # assumption: entropy < episode length (true for 3DBall)
+    entropy, ep_len = sorted(
+        group_a
+    )  # assumption: entropy < episode length (true for 3DBall)
     row = {
-        "Step": int(step), "Policy/Entropy": entropy, "Environment/Episode Length": ep_len,
-        "Trainer Step": int(trainer_step), "Policy/Extrinsic Value Estimate": value_est,
-        "Environment/Cumulative Reward": cum, "Policy/Extrinsic Reward": ext,
+        "Step": int(step),
+        "Policy/Entropy": entropy,
+        "Environment/Episode Length": ep_len,
+        "Trainer Step": int(trainer_step),
+        "Policy/Extrinsic Value Estimate": value_est,
+        "Environment/Cumulative Reward": cum,
+        "Policy/Extrinsic Reward": ext,
         "Is Training": int(is_training),
     }
     if group_b:
-        row.update(zip(["Losses/Policy Loss", "Losses/Value Loss", "Policy/Learning Rate",
-                        "Policy/Epsilon", "Policy/Beta"], group_b))
+        row.update(
+            zip(
+                [
+                    "Losses/Policy Loss",
+                    "Losses/Value Loss",
+                    "Policy/Learning Rate",
+                    "Policy/Epsilon",
+                    "Policy/Beta",
+                ],
+                group_b,
+            )
+        )
     return row
 
 
@@ -110,8 +152,12 @@ def read_yaml(path):
         v = find_key(data, n)
         if v is None:
             fail(f"{path}: randomized parameter '{n}' not found in the YAML")
-        if i < len(header_vals) and not math.isclose(float(header_vals[i]), float(v), rel_tol=1e-9):
-            fail(f"{path}: '{n}' is {v} in the YAML but {header_vals[i]} in its header line")
+        if i < len(header_vals) and not math.isclose(
+            float(header_vals[i]), float(v), rel_tol=1e-9
+        ):
+            fail(
+                f"{path}: '{n}' is {v} in the YAML but {header_vals[i]} in its header line"
+            )
         params[n] = v
     return params, data
 
@@ -127,8 +173,10 @@ def mismatch(run, data):
     decay = 1 - first["Step"] / max_steps if max_steps else 1
     exp_lr = lr * (decay if lr_sched == "linear" else 1)
     exp_beta = beta * (decay if beta_sched == "linear" else 1)
-    return max(abs(first["Policy/Learning Rate"] / exp_lr - 1),
-               abs(first["Policy/Beta"] / exp_beta - 1))
+    return max(
+        abs(first["Policy/Learning Rate"] / exp_lr - 1),
+        abs(first["Policy/Beta"] / exp_beta - 1),
+    )
 
 
 def choose_run(runs, data, path, check):
@@ -138,11 +186,15 @@ def choose_run(runs, data, path, check):
     good = [i for i, s in enumerate(scores) if s is not None and s < 0.15]
     if len(good) != 1:
         shown = ["n/a" if s is None else f"{s:.2f}" for s in scores]
-        fail(f"{path}: cannot match {len(runs)} run(s) in the CSV to this YAML (mismatch per run: "
-             f"{shown}; 0 = perfect). Wrong YAML? Use --no-check to skip this test.")
+        fail(
+            f"{path}: cannot match {len(runs)} run(s) in the CSV to this YAML (mismatch per run: "
+            f"{shown}; 0 = perfect). Wrong YAML? Use --no-check to skip this test."
+        )
     if len(runs) > 1:
-        print(f"merge_experiment: note: the CSV held {len(runs)} runs; used run {good[0] + 1}, "
-              f"which matches the YAML")
+        print(
+            f"merge_experiment: note: the CSV held {len(runs)} runs; used run {good[0] + 1}, "
+            f"which matches the YAML"
+        )
     return good[0]
 
 
@@ -168,16 +220,25 @@ def cmd_merge(a):
             fail(f"{raw_path} has no data rows")
         run = runs[choose_run(runs, data, raw_path, not a.no_check)]
         prefix = a.name or os.path.splitext(name)[0]
+        game = os.path.splitext(name)[0]
+        if game not in COMPLEXITY:
+            fail(f"no complexity score for '{game}'")
         n = next_number(a.out_dir, prefix)
         out_path = os.path.join(a.out_dir, f"{prefix}{n}.csv")
         with open(out_path, "w", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=CSV_COLUMNS + list(params), restval="")
+            w = csv.DictWriter(
+                f,
+                fieldnames=CSV_COLUMNS + list(params) + ["complexity"],
+                restval="",
+            )
             w.writeheader()
             for r in run:
-                w.writerow({**r, **params})
+                w.writerow({**r, **params, "complexity": COMPLEXITY[game]})
         shutil.move(raw_path, os.path.join(a.out_dir, "raw", f"{prefix}{n}_raw.csv"))
-        print(f"merge_experiment: wrote {out_path} ({len(run)} rows, "
-              f"{len(CSV_COLUMNS) + len(params)} columns) from {name} + {os.path.basename(a.yaml)}")
+        print(
+            f"merge_experiment: wrote {out_path} ({len(run)} rows, "
+            f"{len(CSV_COLUMNS) + len(params) + 1} columns) from {name} + {os.path.basename(a.yaml)}"
+        )
 
 
 def cmd_combine(a):
@@ -205,19 +266,30 @@ def cmd_combine(a):
             w = csv.writer(fh)
             w.writerow(header)
             w.writerows(rows)
-        print(f"merge_experiment: wrote {out_path} ({len(files)} experiments, {len(rows)} rows)")
+        print(
+            f"merge_experiment: wrote {out_path} ({len(files)} experiments, {len(rows)} rows)"
+        )
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Merge ML-Agents CSVs with randomized YAML values.")
+    ap = argparse.ArgumentParser(
+        description="Merge ML-Agents CSVs with randomized YAML values."
+    )
     sub = ap.add_subparsers(dest="cmd", required=True)
     m = sub.add_parser("merge", help="merge the latest experiment")
-    m.add_argument("--yaml", required=True, help="the output_<runId>.yaml of this experiment")
+    m.add_argument(
+        "--yaml", required=True, help="the output_<runId>.yaml of this experiment"
+    )
     m.add_argument("--csv-dir", default=os.path.join("results", "csv_output"))
     m.add_argument("--out-dir", default=os.path.join("results", "merged"))
-    m.add_argument("--name", help="file name prefix (default: the CSV's name, e.g. 3DBall)")
-    m.add_argument("--no-check", action="store_true",
-                   help="skip the test that the YAML belongs to this CSV")
+    m.add_argument(
+        "--name", help="file name prefix (default: the CSV's name, e.g. 3DBall)"
+    )
+    m.add_argument(
+        "--no-check",
+        action="store_true",
+        help="skip the test that the YAML belongs to this CSV",
+    )
     c = sub.add_parser("combine", help="append all numbered CSVs into <name>_all.csv")
     c.add_argument("--out-dir", default=os.path.join("results", "merged"))
     c.add_argument("--name", help="only combine this prefix")
