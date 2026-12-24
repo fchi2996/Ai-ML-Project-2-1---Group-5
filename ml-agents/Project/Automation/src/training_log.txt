@@ -56,3 +56,603 @@ Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1-
 Exit code: 0
 Duration: 299 seconds
 ------------------------------
+Run ID: Experiment_20261130_002947_1
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_1.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 209 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_2
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_2.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 210 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_3
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_3.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 209 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_4
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_4.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 234 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_5
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_5.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 201 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_6
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_6.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 205 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_7
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_7.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 211 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_8
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_8.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 212 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_9
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_9.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 226 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_10
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_10.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 213 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_11
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_11.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 204 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_12
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_12.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 222 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_13
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_13.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 208 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_14
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_14.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 205 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_15
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_15.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_16
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_16.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_17
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_17.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 214 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_18
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_18.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 230 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_19
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_19.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 195 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_20
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_20.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 207 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_21
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_21.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 214 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_22
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_22.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_23
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_23.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_24
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_24.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 200 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_25
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_25.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 230 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_26
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_26.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_27
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_27.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 201 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_28
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_28.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_29
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_29.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 210 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_30
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_30.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 200 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_31
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_31.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 209 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_32
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_32.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 207 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_33
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_33.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 197 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_34
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_34.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 265 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_35
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_35.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 203 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_36
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_36.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 201 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_37
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_37.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 201 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_38
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_38.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 243 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_39
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_39.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 200 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_40
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_40.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 205 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_41
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_41.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 210 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_42
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_42.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 197 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_43
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_43.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 193 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_44
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_44.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_45
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_45.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_46
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_46.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 211 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_47
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_47.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 200 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_48
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_48.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 194 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_49
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_49.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 207 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_50
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_50.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 199 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_51
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_51.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 200 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_52
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_52.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 199 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_53
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_53.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 204 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_54
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_54.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 204 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_55
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_55.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 211 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_56
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_56.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 198 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_57
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_57.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 225 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_58
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_58.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 207 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_59
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_59.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 198 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_60
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_60.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 205 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_61
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_61.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 200 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_62
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_62.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 213 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_63
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_63.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_64
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_64.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 217 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_65
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_65.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 209 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_66
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_66.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_67
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_67.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_68
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_68.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 208 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_69
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_69.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 251 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_70
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_70.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 200 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_71
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_71.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 214 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_72
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_72.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 214 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_73
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_73.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 204 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_74
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_74.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 209 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_75
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_75.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 205 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_76
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_76.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 196 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_77
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_77.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 217 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_78
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_78.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 206 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_79
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_79.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 202 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_80
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_80.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 219 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_81
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_81.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 199 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_82
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_82.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 194 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_83
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_83.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 233 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_84
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_84.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 213 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_85
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_85.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 209 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_86
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_86.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 195 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_87
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_87.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 202 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_88
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_88.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 230 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_89
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_89.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 202 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_90
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_90.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 217 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_91
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_91.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 199 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_92
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_92.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 202 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_93
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_93.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 208 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_94
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_94.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 201 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_95
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_95.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 192 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_96
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_96.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 207 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_97
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_97.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 192 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_98
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_98.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 201 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_99
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_99.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 198 seconds
+------------------------------
+Run ID: Experiment_20261130_002947_100
+Configuration: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/ml-agents/Project/Automation/randomizer/output_Experiment_20261130_002947_100.yaml
+Environment: /Users/fchi2996/Documents/University/Project 2-1/Ai-ML-Project-2-1---Group-5/app_Builds/Mac Build/3dballMac.app
+Exit code: 0
+Duration: 198 seconds
+------------------------------

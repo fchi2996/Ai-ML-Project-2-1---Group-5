@@ -103,3 +103,5 @@ coverage.xml
 #local training results
 
 Project/Automation/src/results/
+Project/Automation/randomizer/*.yaml
+Project/Automation/*.class
