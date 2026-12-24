@@ -60,7 +60,7 @@ Installation, configuration and execution of the Java launcher, hyperparameter r
 - [Automation_Instructions](documentation/Automation_Instructions.md)
 
 Docker image setup, building and running the training environment:
-- [Docke_Instructions](documentation/Docker_Instructions.md)
+- [Docker_Instructions](documentation/Docker_Instructions.md)
 
 
 ### Experiment Outputs
